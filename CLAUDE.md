@@ -92,4 +92,4 @@ Stored under `imio.omnia.ocr.interfaces.IOmniaOcrSettings`: `enabled`, `runner`,
 - The views are registered for `IOcrEnabled`. Text views use the `View` permission of the content. `@@ocr-process` and `@@ocr-manage` need `imio.omnia.ocr: Manage text version`, accept POST only and check the plone.protect token.
 - `@@ocr-manage-panel` uses the `View` permission and renders nothing for a user who cannot manage, so a host template can include it for everybody.
 - `enabled` off stops the generation only. Existing text versions stay visible.
-- Namespace packages: `imio`, `imio.omnia` (pkg_resources style, shared with the sibling packages).
+- Namespace packages: `imio`, `imio.omnia` (native, PEP 420, shared with the sibling packages).
